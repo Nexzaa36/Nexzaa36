@@ -1,106 +1,106 @@
+<p align="center">
+  <img src="github-banner(1).gif" alt="Ayush Joshi — Full-Stack Developer" width="100%" />
+</p>
+
 # 👋 Hi, I'm Ayush Joshi
 
-### BCA Student | Full-Stack Developer | Flutter Dev
+### BCA Student | Full-Stack Developer | Flutter Developer
 
-I’m a BCA student passionate about building **web applications, backend systems, and practical software projects**.
-I enjoy learning new technologies, turning ideas into working projects, and continuously improving my development skills.
+I enjoy building **web applications, backend systems, and practical software projects**. I'm particularly interested in backend engineering, APIs, databases, and developing applications that solve real-world problems.
+
+I believe in learning by building, experimenting with new technologies, and continuously improving my development skills.
 
 ---
 
 ## 🧑‍💻 About Me
 
-* 🎓 BCA Student
-* 💻 Interested in **Full-Stack & Backend Development**
-* 🚀 Currently improving my skills in **Node.js, Express.js & JavaScript**
-* 🗄️ Comfortable working with **SQL & NoSQL databases**
-* 🔧 Interested in building real-world projects
-* 📚 Always learning and experimenting with new technologies
+- 🎓 BCA Student
+- 💻 Interested in Full-Stack & Backend Development
+- 🚀 Currently improving my skills in **Node.js, Express.js, JavaScript & Flutter**
+- 🗄️ Working with SQL and NoSQL databases
+- ⚙️ Interested in REST APIs, Microservices & Event-Driven Architecture
+- 📚 Always learning, building and experimenting
 
 ---
 
+## 🛠️ Tech Stack
 
-Web & Backend
-
-<p align="left"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="50"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="50"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="50"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="50"/> </p>
-
-Databases
-
-<p align="left"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="50"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="50"/> </p>
-
-### 🔧 Tools
+**Languages & Frameworks**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-  <img src="https://img.shields.io/badge/JupyterLab-F37626?style=for-the-badge&logo=jupyter&logoColor=white" height="48" />
-  <img src="https://img.shields.io/badge/Dev--C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" height="48" />
+  <img src="https://skillicons.dev/icons?i=c,java,python,dart,js,html,css,nodejs,express,flutter" alt="C, Java, Python, Dart, JavaScript, HTML, CSS, Node.js, Express and Flutter" />
 </p>
 
+**Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" alt="MySQL, PostgreSQL and MongoDB" />
+</p>
+
+**Tools & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,aws" alt="Git, GitHub, VS Code and AWS" />
+  <img src="https://img.shields.io/badge/JupyterLab-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="JupyterLab" />
+</p>
+
+---
 
 ## 🚀 Featured Projects
 
 ### 👟 RUNFOLD — Full-Stack E-Commerce Platform
 
-A full-stack shoe e-commerce website built to understand real-world web development and e-commerce workflows.
+A full-stack shoe e-commerce platform developed to understand real-world web development and e-commerce workflows.
 
 **Tech:** `HTML` `CSS` `JavaScript` `Node.js` `Express.js` `MongoDB`
 
-**Highlights**
-
-* 🛍️ Product browsing and categories
-* 🔐 User authentication
-* 🛒 Shopping cart functionality
-* 📦 Product management
-* 🔌 REST API based backend
-* 🗄️ MongoDB database integration
-
----
+**Key Features**
+- 🛍️ Product browsing and categories
+- 🔐 User authentication
+- 🛒 Shopping cart functionality
+- 📦 Product management
+- 🔌 REST API-based backend
+- 🗄️ MongoDB database integration
+- 📬 Event-driven order processing
 
 ### 🎓 Student Placement Prediction
 
 A machine learning project that predicts student placement outcomes using multiple supervised learning algorithms.
 
-**Tech:** `Python` `Pandas` `Scikit-learn` `Jupyter`
+**Tech:** `Python` `Pandas` `Scikit-learn` `Jupyter Notebook`
 
-**Models**
-
-* Logistic Regression
-* Support Vector Machine
-* K-Nearest Neighbors
-* Decision Tree
+**Algorithms Implemented**
+- Logistic Regression
+- Support Vector Machine (SVM)
+- K-Nearest Neighbors (KNN)
+- Decision Tree
 
 ---
 
-
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Nexzaa36&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nexzaa36&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nexzaa36&show_icons=true&theme=tokyonight&hide_border=true" alt="Ayush's GitHub stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nexzaa36&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </div>
-
 
 ---
 
 ## 🎯 Currently Learning
 
-```text
-Microservices /RABBIT MQ
-   ↓
-CLOUD AMQP
-   ↓
-Full-Stack Development
-```
+- Microservices Architecture
+- RabbitMQ & Message Queues
+- CloudAMQP
+- Backend System Design
+- Scalable Full-Stack Applications
 
 ---
 
 ## 💡 What I Want to Build
 
-I’m interested in building projects that combine:
+I'm interested in building applications that combine:
 
-**Frontend + Backend + Databases + APIs + Real-World Problems**
+**Frontend + Backend + Databases + APIs + Cloud + Real-World Problems**
 
 My goal is to move beyond tutorial projects and develop applications that demonstrate practical software engineering skills.
 
@@ -109,5 +109,7 @@ My goal is to move beyond tutorial projects and develop applications that demons
 <div align="center">
 
 ### 🚀 Learn. Build. Improve. Repeat.
+
+*Building something better, one commit at a time.*
 
 </div>
