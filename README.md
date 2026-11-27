@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="github-banner(1).gif" alt="Ayush Joshi — Full-Stack Developer" width="100%" />
+  <img src="assets/github-banner.gif" alt="Ayush Joshi — Full-Stack Developer" width="100%" />
 </p>
 
 # 👋 Hi, I'm Ayush Joshi
