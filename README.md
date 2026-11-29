@@ -88,17 +88,6 @@ A full-stack shoe e-commerce application featuring product discovery, authentica
 - Event-driven order and inventory communication.
 - Email notifications for order updates.
 
-#### 3. NEMO Wallet — Personal Expense Tracker
-
-A Flutter-based personal spending tracker designed to make daily cash expense tracking simple.
-
-`Flutter` `Dart`
-
-- Quick expense tracking using preset currency denominations.
-- Daily spending summaries.
-- Custom daily spending limits.
-- Spending limit reminders and notifications.
-
 ---
 
 ### Currently Building
