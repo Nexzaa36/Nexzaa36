@@ -2,114 +2,54 @@
   <img src="assets/github-banner.gif" alt="Ayush Joshi — Full-Stack Developer" width="100%" />
 </p>
 
-# 👋 Hi, I'm Ayush Joshi
+<h1 align="center">Ayush Joshi</h1>
+<p align="center">Full-stack developer focused on backend systems, APIs, and Flutter apps.</p>
 
-### BCA Student | Full-Stack Developer | Flutter Developer
-
-I enjoy building **web applications, backend systems, and practical software projects**. I'm particularly interested in backend engineering, APIs, databases, and developing applications that solve real-world problems.
-
-I believe in learning by building, experimenting with new technologies, and continuously improving my development skills.
-
----
-
-## 🧑‍💻 About Me
-
-- 🎓 BCA Student
-- 💻 Interested in Full-Stack & Backend Development
-- 🚀 Currently improving my skills in **Node.js, Express.js, JavaScript & Flutter**
-- 🗄️ Working with SQL and NoSQL databases
-- ⚙️ Interested in REST APIs, Microservices & Event-Driven Architecture
-- 📚 Always learning, building and experimenting
-
----
-
-## 🛠️ Tech Stack
-
-**Languages & Frameworks**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=c,java,python,dart,js,html,css,nodejs,express,flutter" alt="C, Java, Python, Dart, JavaScript, HTML, CSS, Node.js, Express and Flutter" />
-</p>
-
-**Databases**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" alt="MySQL, PostgreSQL and MongoDB" />
-</p>
-
-**Tools & Platforms**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,aws" alt="Git, GitHub, VS Code and AWS" />
-  <img src="https://img.shields.io/badge/JupyterLab-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="JupyterLab" />
+<p align="center">
+  <a href="mailto:workwithayush34@gmail.com">Email</a> ·
+  <a href="https://linkedin.com/in/your-linkedin-handle">LinkedIn</a> ·
+  <a href="https://your-portfolio-link.com">Portfolio</a>
 </p>
 
 ---
 
-## 🚀 Featured Projects
+### Stack
 
-### 👟 RUNFOLD — Full-Stack E-Commerce Platform
-
-A full-stack shoe e-commerce platform developed to understand real-world web development and e-commerce workflows.
-
-**Tech:** `HTML` `CSS` `JavaScript` `Node.js` `Express.js` `MongoDB`
-
-**Key Features**
-- 🛍️ Product browsing and categories
-- 🔐 User authentication
-- 🛒 Shopping cart functionality
-- 📦 Product management
-- 🔌 REST API-based backend
-- 🗄️ MongoDB database integration
-- 📬 Event-driven order processing
-
-### 🎓 Student Placement Prediction
-
-A machine learning project that predicts student placement outcomes using multiple supervised learning algorithms.
-
-**Tech:** `Python` `Pandas` `Scikit-learn` `Jupyter Notebook`
-
-**Algorithms Implemented**
-- Logistic Regression
-- Support Vector Machine (SVM)
-- K-Nearest Neighbors (KNN)
-- Decision Tree
+<p>
+  <img src="https://skillicons.dev/icons?i=js,nodejs,express,flutter,dart,html,css,c,java,python" alt="Languages and frameworks" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,git,github,vscode,aws" alt="Databases and tools" />
+</p>
 
 ---
 
-## 📊 GitHub Statistics
+### Projects
 
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nexzaa36&show_icons=true&theme=tokyonight&hide_border=true" alt="Ayush's GitHub stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nexzaa36&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</div>
+**[Runfold — Full-stack e-commerce platform](https://github.com/Nexzaa36/runfold)**
+Shoe e-commerce app built to work through real product, auth, and order flows end to end.
+`Node.js` `Express` `MongoDB` `JavaScript`
+- REST API backend with user authentication and session handling
+- Product catalog, cart, and order processing
+- Event-driven order pipeline
 
----
+**[Student Placement Prediction](https://github.com/Nexzaa36/student-placement-prediction)**
+Compares four supervised learning models for predicting placement outcomes from student data.
+`Python` `Pandas` `Scikit-learn`
+- Logistic Regression, SVM, KNN, Decision Tree — evaluated and compared
+- Data cleaning and feature prep in Jupyter
 
-## 🎯 Currently Learning
-
-- Microservices Architecture
-- RabbitMQ & Message Queues
-- CloudAMQP
-- Backend System Design
-- Scalable Full-Stack Applications
-
----
-
-## 💡 What I Want to Build
-
-I'm interested in building applications that combine:
-
-**Frontend + Backend + Databases + APIs + Cloud + Real-World Problems**
-
-My goal is to move beyond tutorial projects and develop applications that demonstrate practical software engineering skills.
+*(swap in your actual repo links above — a recruiter who can't click through to code won't go looking for it)*
 
 ---
 
-<div align="center">
+### Currently building
 
-### 🚀 Learn. Build. Improve. Repeat.
+Backend system design — REST APIs, message queues (RabbitMQ), and services that hold up under load rather than just under a demo.
 
-*Building something better, one commit at a time.*
+---
 
-</div>
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Nexzaa36&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nexzaa36&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+</p>
